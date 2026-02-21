@@ -1,0 +1,83 @@
+{
+  "agents": {
+    "sales_campaign_manager": {
+      "agent_id": "69999d6d12d8a770613500b3",
+      "name": "Sales Campaign Manager",
+      "type": "manager",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "managed_agents": ["69999d28fb0ac83a20d5b1bc", "69999d3dfb0ac83a20d5b1d2", "69999d2a7592db2830ccecee"],
+      "tools": [],
+      "capabilities": {
+        "voice_config": null,
+        "image_output_config": null,
+        "file_output": false
+      }
+    },
+    "lead_research_agent": {
+      "agent_id": "69999d28fb0ac83a20d5b1bc",
+      "name": "Lead Research Agent",
+      "type": "sub-agent",
+      "model": "sonar-pro",
+      "provider": "perplexity",
+      "tools": [],
+      "capabilities": {
+        "voice_config": null,
+        "image_output_config": null,
+        "file_output": false
+      }
+    },
+    "lead_enrichment_agent": {
+      "agent_id": "69999d3dfb0ac83a20d5b1d2",
+      "name": "Lead Enrichment Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "tools": ["APOLLO_PEOPLE_SEARCH", "APOLLO_PEOPLE_ENRICHMENT", "APOLLO_ORGANIZATION_ENRICHMENT", "APOLLO_ORGANIZATION_SEARCH"],
+      "capabilities": {
+        "voice_config": null,
+        "image_output_config": null,
+        "file_output": false
+      }
+    },
+    "outreach_copywriter_agent": {
+      "agent_id": "69999d2a7592db2830ccecee",
+      "name": "Outreach Copywriter Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "tools": [],
+      "capabilities": {
+        "voice_config": null,
+        "image_output_config": null,
+        "file_output": false
+      }
+    },
+    "outreach_delivery_agent": {
+      "agent_id": "69999d6e12d8a770613500b5",
+      "name": "Outreach Delivery Agent",
+      "type": "independent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "tools": ["GMAIL_SEND_EMAIL", "GMAIL_FETCH_EMAILS"],
+      "capabilities": {
+        "voice_config": null,
+        "image_output_config": null,
+        "file_output": false
+      }
+    },
+    "nurture_sequence_agent": {
+      "agent_id": "69999d6ffb0ac83a20d5b1f1",
+      "name": "Nurture Sequence Agent",
+      "type": "independent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "tools": ["GMAIL_SEND_EMAIL", "GMAIL_FETCH_EMAILS"],
+      "capabilities": {
+        "voice_config": null,
+        "image_output_config": null,
+        "file_output": false
+      }
+    }
+  }
+}

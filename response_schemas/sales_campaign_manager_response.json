@@ -1,0 +1,84 @@
+{
+  "agent_name": "Sales Campaign Manager",
+  "agent_id": "69999d6d12d8a770613500b3",
+  "description": "Coordinates lead research, enrichment, and outreach draft generation; aggregates enriched lead profiles with personalized email drafts for user review",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "campaign_results": {
+      "leads": [
+        {
+          "company_name": "string",
+          "website": "string",
+          "industry": "string",
+          "employee_count": "string",
+          "location": "string",
+          "revenue": "string",
+          "funding": "string",
+          "technologies": [
+            "string"
+          ],
+          "contact_name": "string",
+          "contact_title": "string",
+          "contact_email": "string",
+          "contact_phone": "string",
+          "linkedin_url": "string",
+          "enrichment_score": "number",
+          "intent_signals": [
+            "string"
+          ],
+          "email_draft": {
+            "subject_line": "string",
+            "email_body": "string",
+            "personalization_points": [
+              "string"
+            ],
+            "pain_point_targeted": "string",
+            "tone": "string"
+          }
+        }
+      ],
+      "total_leads": "number",
+      "campaign_summary": "string"
+    }
+  },
+  "example_response": {
+    "campaign_results": {
+      "leads": [
+        {
+          "company_name": "sample string",
+          "website": "sample string",
+          "industry": "sample string",
+          "employee_count": "sample string",
+          "location": "sample string",
+          "revenue": "sample string",
+          "funding": "sample string",
+          "technologies": [
+            "sample string"
+          ],
+          "contact_name": "sample string",
+          "contact_title": "sample string",
+          "contact_email": "sample string",
+          "contact_phone": "sample string",
+          "linkedin_url": "sample string",
+          "enrichment_score": 0,
+          "intent_signals": [
+            "sample string"
+          ],
+          "email_draft": {
+            "subject_line": "sample string",
+            "email_body": "sample string",
+            "personalization_points": [
+              "sample string"
+            ],
+            "pain_point_targeted": "sample string",
+            "tone": "sample string"
+          }
+        }
+      ],
+      "total_leads": 0,
+      "campaign_summary": "sample string"
+    }
+  }
+}

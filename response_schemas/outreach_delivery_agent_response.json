@@ -1,0 +1,44 @@
+{
+  "agent_name": "Outreach Delivery Agent",
+  "agent_id": "69999d6e12d8a770613500b5",
+  "description": "Sends user-approved outreach emails to leads via Gmail; handles email delivery and confirmation",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "delivery_report": {
+      "total_sent": "number",
+      "total_failed": "number",
+      "results": [
+        {
+          "contact_name": "string",
+          "contact_email": "string",
+          "company_name": "string",
+          "subject_line": "string",
+          "status": "string",
+          "timestamp": "string",
+          "error_message": "string"
+        }
+      ],
+      "summary": "string"
+    }
+  },
+  "example_response": {
+    "delivery_report": {
+      "total_sent": 0,
+      "total_failed": 0,
+      "results": [
+        {
+          "contact_name": "sample string",
+          "contact_email": "sample string",
+          "company_name": "sample string",
+          "subject_line": "sample string",
+          "status": "sample string",
+          "timestamp": "sample string",
+          "error_message": "sample string"
+        }
+      ],
+      "summary": "sample string"
+    }
+  }
+}

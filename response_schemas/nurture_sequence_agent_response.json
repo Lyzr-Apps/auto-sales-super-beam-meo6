@@ -1,0 +1,52 @@
+{
+  "agent_name": "Nurture Sequence Agent",
+  "agent_id": "69999d6ffb0ac83a20d5b1f1",
+  "description": "Monitors lead engagement signals and generates/sends behavioral trigger-based follow-up emails \u2014 handles no-reply follow-ups, re-engagement, and drip sequences via Gmail",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "nurture_report": {
+      "total_leads_processed": "number",
+      "follow_ups_sent": "number",
+      "leads_skipped": "number",
+      "actions": [
+        {
+          "contact_name": "string",
+          "contact_email": "string",
+          "company_name": "string",
+          "engagement_status": "string",
+          "action_taken": "string",
+          "follow_up_number": "number",
+          "subject_line": "string",
+          "email_body": "string",
+          "trigger_reason": "string",
+          "timestamp": "string"
+        }
+      ],
+      "summary": "string"
+    }
+  },
+  "example_response": {
+    "nurture_report": {
+      "total_leads_processed": 0,
+      "follow_ups_sent": 0,
+      "leads_skipped": 0,
+      "actions": [
+        {
+          "contact_name": "sample string",
+          "contact_email": "sample string",
+          "company_name": "sample string",
+          "engagement_status": "sample string",
+          "action_taken": "sample string",
+          "follow_up_number": 0,
+          "subject_line": "sample string",
+          "email_body": "sample string",
+          "trigger_reason": "sample string",
+          "timestamp": "sample string"
+        }
+      ],
+      "summary": "sample string"
+    }
+  }
+}
